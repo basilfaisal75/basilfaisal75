@@ -13,7 +13,7 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/basil-faisal-66b2261b0"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Based%20in-London%2C%20UK-161b22?style=flat-square&logo=googlemaps&logoColor=00ff9c"/>
   <img src="https://img.shields.io/badge/Open%20to-Graduate%20Cyber%20%26%20Consulting%20Roles-161b22?style=flat-square&logo=hackthebox&logoColor=00ff9c"/>
   <img src="https://komarev.com/ghpvc/?username=basilfaisal75&style=flat-square&color=00ff9c&label=Profile+views" alt="profile views"/>
